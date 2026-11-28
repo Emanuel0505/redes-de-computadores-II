@@ -1,0 +1,7 @@
+ body { font-family: sans-serif; max-width: 500px; margin: 30px auto; background-color: black; color: white;}
+    #msgs { height: 350px; overflow-y: auto; border: 1px solid #ffffff; padding: 10px; border-radius: 6px; }
+    .msg { margin: 4px 0; white-space: pre-line;}
+    .eu { text-align: right; color: #cfef1e; }
+    form { display: flex; gap: 6px; margin-top: 10px; }
+    input { flex: 1; padding: 8px; background-color: black; color: white;}
+    button { background-color: black; color: white;}
