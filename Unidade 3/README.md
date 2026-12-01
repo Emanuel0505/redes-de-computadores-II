@@ -22,6 +22,9 @@ Na pasta `Unidade 3`, execute:
 
 ```bash
 docker compose up -d --build
+
+# para publicar na rede com o nome de chat.local
+avahi-publish -a -R chat.local $(ip route get 1 | awk '{print $7; exit}')
 ```
 
 Depois, acesse:
@@ -29,6 +32,8 @@ Depois, acesse:
 ```text
 http://localhost:8080
 ```
+
+
 
 Ao abrir a página, informe o tópico da sala e seu nome. Abra a página em outros navegadores ou abas e use o mesmo tópico para trocar mensagens.
 
